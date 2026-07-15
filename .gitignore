@@ -1,0 +1,20 @@
+# === 보안: KIS 실제 키/토큰 절대 커밋 금지 ===
+config/kis.env
+data/.kis_token.json
+
+# === 데이터 캐시(재다운로드 가능, 저장소 비대화 방지) ===
+data/*.csv
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# === OS / IDE ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
